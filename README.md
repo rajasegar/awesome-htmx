@@ -197,6 +197,7 @@ development platform with support for many frontends, including HTMX.
 ### Rust
 
 - [TodoMVC App](https://github.com/syarul/todomvc-rust-astra-maud-htmx-_hyperscript) - TodoMVC App built with `Rust`, `Astra`, `maud`, `HTMX` and `_hyperscript`. Astra runs a small event I/O loop and maud is blazing fast, super type-safe, and easy to deploy.
+- [NeoForum](https://github.com/karacocukk/neoforum) - Self-hosted classic forum engine built with `Rust`, `Axum`, `Askama`, `SQLite`, and `HTMX`. Single binary with full-text search, moderation, and live demo.
 
 ### Go
 
