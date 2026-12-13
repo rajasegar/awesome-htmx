@@ -286,6 +286,7 @@ development platform with support for many frontends, including HTMX.
 - [htmx-modal-example](https://github.com/benpate/htmx-modal-example) - An experiment to work design modal dialogs in HTMX.
 - [quarkus-htmx-todos](https://github.com/derkoe/quarkus-htmx-todos) - Todo App in Quarkus with htmx.
 - [htmx-ai](https://github.com/bufferhead-code/htmx-ai) - Use ChatGPT Code Generation as a Backend for HTMX
+- [monoscope](https://github.com/monoscope-tech/monoscope) - Open-source observability platform whose web UI is built with htmx on a Haskell back-end (Servant, Lucid).
 
 ## Podcasts
 
